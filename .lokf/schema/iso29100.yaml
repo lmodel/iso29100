@@ -18,7 +18,7 @@ annotations:
   edition: '2'
   publication_date: '2024-02-16'
   replaces: ISO/IEC 29100:2011, ISO/IEC 29100:2011/Amd 1:2018
-  iso_open_data_date: '2026-11-05'
+  iso_open_data_date: '2026-12-14'
 comments:
 - The version is the edition the schema models, and source is ISO's page for it. ISO Open Data's records
   of the edition and of the two it replaced are copied to src/iso29100/schema/iso-open-data/ on the date

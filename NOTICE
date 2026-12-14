@@ -44,7 +44,7 @@ ISO Open Data
 
 src/iso29100/schema/iso-open-data/iso_deliverables_metadata.jsonl holds ISO's
 records of ISO/IEC 29100:2024, ISO/IEC 29100:2011 and ISO/IEC
-29100:2011/Amd 1:2018, taken on 2026-11-05 from
+29100:2011/Amd 1:2018, taken on 2026-12-14 from
 https://isopublicstorageprod.blob.core.windows.net/opendata/_latest/iso_deliverables_metadata/json/iso_deliverables_metadata.jsonl.
 Each line is ISO's record as published, without its "scope" field.
 scripts/check_upstream_release.py pins each line by its hash and compares it

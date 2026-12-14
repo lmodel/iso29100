@@ -14,7 +14,7 @@ annotations:
     value: ISO/IEC 29100:2011, ISO/IEC 29100:2011/Amd 1:2018
   iso_open_data_date:
     tag: iso_open_data_date
-    value: '2026-11-05'
+    value: '2026-12-14'
 description: A LinkML model of the records an organization keeps when it applies the
   privacy framework of ISO/IEC 29100:2024 to the information and communication technology
   (ICT) systems that handle personally identifiable information (PII). The records
@@ -2962,6 +2962,6 @@ classes:
     class_uri: iso29100:PfPreference
 metamodel_version: 1.12.0
 source_file: iso29100.yaml
-source_file_date: '2026-11-05T14:19:57'
+source_file_date: '2026-12-14T22:51:59'
 source_file_size: 34943
 
