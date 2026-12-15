@@ -40,7 +40,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfBreach"^^xsd:anyURI ;
 	linkml:description "A time when PII was handled against a safeguarding requirement: what happened, who was told and what was done." ;
 	linkml:mixins <https://w3id.org/lmodel/iso29100/PfRecordMixin> ;
-	linkml:slot_usage _:c14n12 ;
+	linkml:slot_usage _:c14n13 ;
 	linkml:slots <https://w3id.org/lmodel/iso29100/PfRecordMixin_title> , <https://w3id.org/lmodel/iso29100/description> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_closed> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_discovered> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_occurred> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_severity> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breached_requirements> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_immediate_actions> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_lessons> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_notification_required> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_notifications> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_principals_affected> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_remediation> , <https://w3id.org/lmodel/iso29100/pf_concerned_pii> , <https://w3id.org/lmodel/iso29100/pf_id> .
 <https://w3id.org/lmodel/iso29100/PfConsent> a linkml:ClassDefinition ;
 	skos:exactMatch "dpv:InformedConsent"^^xsd:anyURI ;
@@ -52,7 +52,7 @@
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfConsent"^^xsd:anyURI ;
 	linkml:description "One person's agreement to the processing of their PII for stated purposes, and where it stands." ;
 	linkml:mixins <https://w3id.org/lmodel/iso29100/PfRecordMixin> ;
-	linkml:slot_usage _:c14n15 ;
+	linkml:slot_usage _:c14n16 ;
 	linkml:slots <https://w3id.org/lmodel/iso29100/PfConsent_pf_principal> , <https://w3id.org/lmodel/iso29100/PfRecordMixin_title> , <https://w3id.org/lmodel/iso29100/description> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_given> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_mechanism> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_state> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_withdrawn> , <https://w3id.org/lmodel/iso29100/pf_concerned_pii> , <https://w3id.org/lmodel/iso29100/pf_evidence> , <https://w3id.org/lmodel/iso29100/pf_id> , <https://w3id.org/lmodel/iso29100/pf_purposes> .
 <https://w3id.org/lmodel/iso29100/PfConsentMechanism> skos:inScheme "https://w3id.org/lmodel/iso29100"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfConsentMechanism"^^xsd:anyURI ;
@@ -78,7 +78,7 @@
 	linkml:usage_slot_name "pf_principal" .
 <https://w3id.org/lmodel/iso29100/PfControl> a linkml:ClassDefinition ;
 	skos:inScheme "https://w3id.org/lmodel/iso29100"^^xsd:anyURI ;
-	linkml:annotations _:c14n16 ;
+	linkml:annotations _:c14n17 ;
 	linkml:attributes <https://w3id.org/lmodel/iso29100/pf_answers_requirements> , <https://w3id.org/lmodel/iso29100/pf_control_detail> , <https://w3id.org/lmodel/iso29100/pf_control_kind> , <https://w3id.org/lmodel/iso29100/pf_control_objective> , <https://w3id.org/lmodel/iso29100/pf_control_responsible> , <https://w3id.org/lmodel/iso29100/pf_control_state> ;
 	linkml:class_uri "https://w3id.org/lmodel/iso29100/PfControl"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfControl"^^xsd:anyURI ;
@@ -145,13 +145,13 @@
 	skos:inScheme "https://w3id.org/lmodel/iso29100"^^xsd:anyURI ;
 	skos:narrowMatch "dpv:PersonalData"^^xsd:anyURI ;
 	skos:note "DPV's mapping says dpv:PersonalData is narrower than the standard's PII, and this class keeps that direction." ;
-	linkml:annotations _:c14n9 ;
+	linkml:annotations _:c14n10 ;
 	linkml:attributes <https://w3id.org/lmodel/iso29100/pf_linkability> , <https://w3id.org/lmodel/iso29100/pf_pii_categories> , <https://w3id.org/lmodel/iso29100/pf_pseudonymized> , <https://w3id.org/lmodel/iso29100/pf_recognized_by> , <https://w3id.org/lmodel/iso29100/pf_sensitivity> ;
 	linkml:class_uri "https://w3id.org/lmodel/iso29100/PfPiiItem"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfPiiItem"^^xsd:anyURI ;
 	linkml:description "A piece or set of information that can be tied to a person, why it counts as PII, how sensitive it is and how it is handled." ;
 	linkml:mixins <https://w3id.org/lmodel/iso29100/PfRecordMixin> ;
-	linkml:slot_usage _:c14n11 ;
+	linkml:slot_usage _:c14n12 ;
 	linkml:slots <https://w3id.org/lmodel/iso29100/PfRecordMixin_title> , <https://w3id.org/lmodel/iso29100/description> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_linkability> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_pii_categories> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_pseudonymized> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_recognized_by> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_sensitivity> , <https://w3id.org/lmodel/iso29100/pf_concerned_principals> , <https://w3id.org/lmodel/iso29100/pf_id> , <https://w3id.org/lmodel/iso29100/pf_operations> , <https://w3id.org/lmodel/iso29100/pf_retention> .
 <https://w3id.org/lmodel/iso29100/PfPiiPrincipal> a linkml:ClassDefinition ;
 	skos:exactMatch "dpv:DataSubject"^^xsd:anyURI ;
@@ -181,7 +181,7 @@
 	linkml:permissible_values <https://w3id.org/lmodel/iso29100/direct_identifier> , <https://w3id.org/lmodel/iso29100/distinguishing_trait> , <https://w3id.org/lmodel/iso29100/linked_information> , <https://w3id.org/lmodel/iso29100/metadata> , <https://w3id.org/lmodel/iso29100/pseudonym> , <https://w3id.org/lmodel/iso29100/unsolicited> .
 <https://w3id.org/lmodel/iso29100/PfPolicy> a linkml:ClassDefinition ;
 	skos:inScheme "https://w3id.org/lmodel/iso29100"^^xsd:anyURI ;
-	linkml:annotations _:c14n8 ;
+	linkml:annotations _:c14n9 ;
 	linkml:attributes <https://w3id.org/lmodel/iso29100/pf_inquiry_contact> , <https://w3id.org/lmodel/iso29100/pf_policy_audience> , <https://w3id.org/lmodel/iso29100/pf_policy_effective_date> , <https://w3id.org/lmodel/iso29100/pf_policy_last_reviewed> , <https://w3id.org/lmodel/iso29100/pf_policy_scope> , <https://w3id.org/lmodel/iso29100/pf_policy_version> , <https://w3id.org/lmodel/iso29100/pf_retention_statement> , <https://w3id.org/lmodel/iso29100/pf_stated_rights> ;
 	linkml:class_uri "https://w3id.org/lmodel/iso29100/PfPolicy"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfPolicy"^^xsd:anyURI ;
@@ -225,7 +225,7 @@
 	linkml:permissible_values <https://w3id.org/lmodel/iso29100/principle_6_10> , <https://w3id.org/lmodel/iso29100/principle_6_11> , <https://w3id.org/lmodel/iso29100/principle_6_12> , <https://w3id.org/lmodel/iso29100/principle_6_2> , <https://w3id.org/lmodel/iso29100/principle_6_3> , <https://w3id.org/lmodel/iso29100/principle_6_4> , <https://w3id.org/lmodel/iso29100/principle_6_5> , <https://w3id.org/lmodel/iso29100/principle_6_6> , <https://w3id.org/lmodel/iso29100/principle_6_7> , <https://w3id.org/lmodel/iso29100/principle_6_8> , <https://w3id.org/lmodel/iso29100/principle_6_9> .
 <https://w3id.org/lmodel/iso29100/PfPrincipleImplementation> a linkml:ClassDefinition ;
 	skos:inScheme "https://w3id.org/lmodel/iso29100"^^xsd:anyURI ;
-	linkml:annotations _:c14n13 ;
+	linkml:annotations _:c14n14 ;
 	linkml:attributes <https://w3id.org/lmodel/iso29100/pf_gaps> , <https://w3id.org/lmodel/iso29100/pf_improvements> , <https://w3id.org/lmodel/iso29100/pf_last_assessed> , <https://w3id.org/lmodel/iso29100/pf_measures> , <https://w3id.org/lmodel/iso29100/pf_principle> ;
 	linkml:class_uri "https://w3id.org/lmodel/iso29100/PfPrincipleImplementation"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfPrincipleImplementation"^^xsd:anyURI ;
@@ -305,7 +305,7 @@
 	linkml:permissible_values <https://w3id.org/lmodel/iso29100/ordinary> , <https://w3id.org/lmodel/iso29100/sensitive> .
 <https://w3id.org/lmodel/iso29100/PfThirdParty> a linkml:ClassDefinition ;
 	skos:inScheme "https://w3id.org/lmodel/iso29100"^^xsd:anyURI ;
-	linkml:annotations _:c14n10 ;
+	linkml:annotations _:c14n11 ;
 	linkml:attributes <https://w3id.org/lmodel/iso29100/pf_receiving_purpose> , <https://w3id.org/lmodel/iso29100/pf_transfer_basis> ;
 	linkml:class_uri "https://w3id.org/lmodel/iso29100/PfThirdParty"^^xsd:anyURI ;
 	linkml:definition_uri "https://w3id.org/lmodel/iso29100/PfThirdParty"^^xsd:anyURI ;
@@ -437,7 +437,7 @@
 	rdfs:seeAlso "https://lmodel.github.io/iso29100"^^xsd:anyURI , "https://www.iso.org/standard/85938.html"^^xsd:anyURI ;
 	skos:note "Every record that other records refer to has a pf_id, and a reference holds that identifier. PfFramework holds each kind of record in a list of its own." , "ISO/IEC 29100 is copyright ISO and IEC, and none of its text is reproduced here. An element's title and description are this project's own words. An element cites what it models by number in the iso29100_clause annotation only where a third party's public outline of the edition gives that number, so terms and lower subclauses go uncited. A reader with a licensed copy looks the text up there." , "The mappings to the Data Privacy Vocabulary (DPV) are the five rows DPV publishes for this edition, in upstream/dpv-iso.ttl, with DPV's direction kept. No other mapping is declared, because no source states one." , "The version is the edition the schema models, and source is ISO's page for it. ISO Open Data's records of the edition and of the two it replaced are copied to src/iso29100/schema/iso-open-data/ on the date the annotations give, and scripts/check_upstream_release.py reports when ISO changes them. The release tags are the schema's own versions." ;
 	sh:declare _:c14n0 , _:c14n21 , _:c14n24 , _:c14n3 , _:c14n47 ;
-	linkml:annotations _:c14n17 , _:c14n23 , _:c14n51 , _:c14n53 , _:c14n59 ;
+	linkml:annotations _:c14n23 , _:c14n51 , _:c14n53 , _:c14n59 , _:c14n7 ;
 	linkml:classes <https://w3id.org/lmodel/iso29100/PfActor> , <https://w3id.org/lmodel/iso29100/PfBreach> , <https://w3id.org/lmodel/iso29100/PfConsent> , <https://w3id.org/lmodel/iso29100/PfControl> , <https://w3id.org/lmodel/iso29100/PfFramework> , <https://w3id.org/lmodel/iso29100/PfImpactAssessment> , <https://w3id.org/lmodel/iso29100/PfPiiController> , <https://w3id.org/lmodel/iso29100/PfPiiFlow> , <https://w3id.org/lmodel/iso29100/PfPiiItem> , <https://w3id.org/lmodel/iso29100/PfPiiPrincipal> , <https://w3id.org/lmodel/iso29100/PfPiiProcessor> , <https://w3id.org/lmodel/iso29100/PfPolicy> , <https://w3id.org/lmodel/iso29100/PfPreference> , <https://w3id.org/lmodel/iso29100/PfPrincipleImplementation> , <https://w3id.org/lmodel/iso29100/PfProcessingActivity> , <https://w3id.org/lmodel/iso29100/PfRecordMixin> , <https://w3id.org/lmodel/iso29100/PfRisk> , <https://w3id.org/lmodel/iso29100/PfSafeguardingRequirement> , <https://w3id.org/lmodel/iso29100/PfThirdParty> ;
 	linkml:default_prefix "iso29100" ;
 	linkml:default_range <https://w3id.org/lmodel/iso29100/string> ;
@@ -448,7 +448,7 @@
 	linkml:metamodel_version "1.12.0" ;
 	linkml:slots <https://w3id.org/lmodel/iso29100/PfActor_pf_actor_type> , <https://w3id.org/lmodel/iso29100/PfConsent_pf_principal> , <https://w3id.org/lmodel/iso29100/PfPreference_pf_principal> , <https://w3id.org/lmodel/iso29100/PfRecordMixin_title> , <https://w3id.org/lmodel/iso29100/description> , <https://w3id.org/lmodel/iso29100/pfActor__pf_contact> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_closed> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_discovered> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_occurred> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breach_severity> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_breached_requirements> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_immediate_actions> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_lessons> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_notification_required> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_notifications> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_principals_affected> , <https://w3id.org/lmodel/iso29100/pfBreach__pf_remediation> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_given> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_mechanism> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_state> , <https://w3id.org/lmodel/iso29100/pfConsent__pf_consent_withdrawn> , <https://w3id.org/lmodel/iso29100/pfControl__pf_answers_requirements> , <https://w3id.org/lmodel/iso29100/pfControl__pf_control_detail> , <https://w3id.org/lmodel/iso29100/pfControl__pf_control_kind> , <https://w3id.org/lmodel/iso29100/pfControl__pf_control_objective> , <https://w3id.org/lmodel/iso29100/pfControl__pf_control_responsible> , <https://w3id.org/lmodel/iso29100/pfControl__pf_control_state> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_actors> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_breaches> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_consents> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_controls> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_flows> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_ict_systems> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_impact_assessments> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_organization> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_pii_items> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_policies> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_preferences> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_principle_implementations> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_processing_activities> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_risks> , <https://w3id.org/lmodel/iso29100/pfFramework__pf_safeguarding_requirements> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_assessed_activities> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_assessment_date> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_assessment_outcome> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_assessment_scope> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_assessor> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_consultations> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_next_assessment> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_risks_accepted> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_risks_found> , <https://w3id.org/lmodel/iso29100/pfImpactAssessment__pf_risks_treated> , <https://w3id.org/lmodel/iso29100/pfPiiController__pf_appointed_processors> , <https://w3id.org/lmodel/iso29100/pfPiiController__pf_controller_policy> , <https://w3id.org/lmodel/iso29100/pfPiiController__pf_privacy_officer> , <https://w3id.org/lmodel/iso29100/pfPiiFlow__pf_decides_afterwards> , <https://w3id.org/lmodel/iso29100/pfPiiFlow__pf_provider> , <https://w3id.org/lmodel/iso29100/pfPiiFlow__pf_recipient> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_linkability> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_pii_categories> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_pseudonymized> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_recognized_by> , <https://w3id.org/lmodel/iso29100/pfPiiItem__pf_sensitivity> , <https://w3id.org/lmodel/iso29100/pfPiiProcessor__pf_instructing_controllers> , <https://w3id.org/lmodel/iso29100/pfPiiProcessor__pf_processing_agreement> , <https://w3id.org/lmodel/iso29100/pfPiiProcessor__pf_sub_processors> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_inquiry_contact> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_policy_audience> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_policy_effective_date> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_policy_last_reviewed> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_policy_scope> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_policy_version> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_retention_statement> , <https://w3id.org/lmodel/iso29100/pfPolicy__pf_stated_rights> , <https://w3id.org/lmodel/iso29100/pfPreference__pf_preference_recorded> , <https://w3id.org/lmodel/iso29100/pfPreference__pf_preference_scope> , <https://w3id.org/lmodel/iso29100/pfPreference__pf_refused_operations> , <https://w3id.org/lmodel/iso29100/pfPreference__pf_refused_recipients> , <https://w3id.org/lmodel/iso29100/pfPreference__pf_wants_anonymity> , <https://w3id.org/lmodel/iso29100/pfPreference__pf_wants_pseudonymity> , <https://w3id.org/lmodel/iso29100/pfPrincipleImplementation__pf_gaps> , <https://w3id.org/lmodel/iso29100/pfPrincipleImplementation__pf_improvements> , <https://w3id.org/lmodel/iso29100/pfPrincipleImplementation__pf_last_assessed> , <https://w3id.org/lmodel/iso29100/pfPrincipleImplementation__pf_measures> , <https://w3id.org/lmodel/iso29100/pfPrincipleImplementation__pf_principle> , <https://w3id.org/lmodel/iso29100/pfProcessingActivity__pf_activity_flows> , <https://w3id.org/lmodel/iso29100/pfProcessingActivity__pf_controller> , <https://w3id.org/lmodel/iso29100/pfProcessingActivity__pf_crosses_borders> , <https://w3id.org/lmodel/iso29100/pfProcessingActivity__pf_processors> , <https://w3id.org/lmodel/iso29100/pfProcessingActivity__pf_sensitivities> , <https://w3id.org/lmodel/iso29100/pfProcessingActivity__pf_transfer_safeguards> , <https://w3id.org/lmodel/iso29100/pfRisk__pf_risk_consequence> , <https://w3id.org/lmodel/iso29100/pfRisk__pf_risk_inherent_level> , <https://w3id.org/lmodel/iso29100/pfRisk__pf_risk_likelihood> , <https://w3id.org/lmodel/iso29100/pfRisk__pf_risk_owner> , <https://w3id.org/lmodel/iso29100/pfRisk__pf_risk_residual_level> , <https://w3id.org/lmodel/iso29100/pfRisk__pf_risk_source> , <https://w3id.org/lmodel/iso29100/pfSafeguardingRequirement__pf_applies_to> , <https://w3id.org/lmodel/iso29100/pfSafeguardingRequirement__pf_met_by> , <https://w3id.org/lmodel/iso29100/pfSafeguardingRequirement__pf_requirement_factor> , <https://w3id.org/lmodel/iso29100/pfSafeguardingRequirement__pf_requirement_source> , <https://w3id.org/lmodel/iso29100/pfThirdParty__pf_receiving_purpose> , <https://w3id.org/lmodel/iso29100/pfThirdParty__pf_transfer_basis> , <https://w3id.org/lmodel/iso29100/pf_actor_type> , <https://w3id.org/lmodel/iso29100/pf_concerned_pii> , <https://w3id.org/lmodel/iso29100/pf_concerned_principals> , <https://w3id.org/lmodel/iso29100/pf_evidence> , <https://w3id.org/lmodel/iso29100/pf_id> , <https://w3id.org/lmodel/iso29100/pf_jurisdictions> , <https://w3id.org/lmodel/iso29100/pf_legal_bases> , <https://w3id.org/lmodel/iso29100/pf_operations> , <https://w3id.org/lmodel/iso29100/pf_principal> , <https://w3id.org/lmodel/iso29100/pf_principles> , <https://w3id.org/lmodel/iso29100/pf_purposes> , <https://w3id.org/lmodel/iso29100/pf_related_controls> , <https://w3id.org/lmodel/iso29100/pf_retention> , <https://w3id.org/lmodel/iso29100/title> ;
 	linkml:source_file "iso29100.yaml" ;
-	linkml:source_file_date "2026-11-07T02:04:00"^^xsd:dateTime ;
+	linkml:source_file_date "2026-12-14T22:51:59"^^xsd:dateTime ;
 	linkml:source_file_size 34943 ;
 	linkml:types <https://w3id.org/lmodel/iso29100/boolean> , <https://w3id.org/lmodel/iso29100/curie> , <https://w3id.org/lmodel/iso29100/date> , <https://w3id.org/lmodel/iso29100/date_or_datetime> , <https://w3id.org/lmodel/iso29100/datetime> , <https://w3id.org/lmodel/iso29100/decimal> , <https://w3id.org/lmodel/iso29100/double> , <https://w3id.org/lmodel/iso29100/float> , <https://w3id.org/lmodel/iso29100/integer> , <https://w3id.org/lmodel/iso29100/jsonpath> , <https://w3id.org/lmodel/iso29100/jsonpointer> , <https://w3id.org/lmodel/iso29100/ncname> , <https://w3id.org/lmodel/iso29100/nodeidentifier> , <https://w3id.org/lmodel/iso29100/objectidentifier> , <https://w3id.org/lmodel/iso29100/pf_duration> , <https://w3id.org/lmodel/iso29100/sparqlpath> , <https://w3id.org/lmodel/iso29100/string> , <https://w3id.org/lmodel/iso29100/time> , <https://w3id.org/lmodel/iso29100/uri> , <https://w3id.org/lmodel/iso29100/uriorcurie> .
 <https://w3id.org/lmodel/iso29100/jsonpath> dcterms:conformsTo "https://www.ietf.org/archive/id/draft-goessner-dispatch-jsonpath-00.html" ;
@@ -1823,10 +1823,10 @@
 <https://w3id.org/lmodel/iso29100/physical> linkml:description "A measure that guards the places and equipment where PII sits." .
 <https://w3id.org/lmodel/iso29100/planned> linkml:description "It is decided on but not started." .
 <https://w3id.org/lmodel/iso29100/principle_6_10> dcterms:title "6.10 Answer for it" ;
-	linkml:annotations _:c14n14 ;
+	linkml:annotations _:c14n15 ;
 	linkml:description "The organization writes down its duties, keeps protection in place when PII passes to others, and handles complaints and redress." .
 <https://w3id.org/lmodel/iso29100/principle_6_11> dcterms:title "6.11 Keep it safe" ;
-	linkml:annotations _:c14n7 ;
+	linkml:annotations _:c14n8 ;
 	linkml:description "Security measures at every level guard PII against loss and unauthorized reach for as long as it is held." .
 <https://w3id.org/lmodel/iso29100/principle_6_12> dcterms:title "6.12 Show the rules are met" ;
 	linkml:annotations _:c14n42 ;
@@ -1933,18 +1933,19 @@ _:c14n0 sh:namespace "http://schema.org/"^^xsd:anyURI ;
 _:c14n1 skos:example "5.4" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
 _:c14n10 a linkml:Annotation ;
+	skos:example "5.4" ;
+	linkml:tag "iso29100_clause"^^xsd:anyURI .
+_:c14n11 a linkml:Annotation ;
 	skos:example "5.2" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
-_:c14n13 a linkml:Annotation ;
+_:c14n14 a linkml:Annotation ;
 	skos:example "6.1" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
-_:c14n14 skos:example "6.10" ;
+_:c14n15 skos:example "6.10" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
-_:c14n16 a linkml:Annotation ;
+_:c14n17 a linkml:Annotation ;
 	skos:example "5.7" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
-_:c14n17 skos:example "2026-11-05" ;
-	linkml:tag "iso_open_data_date"^^xsd:anyURI .
 _:c14n20 skos:example "6.8" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
 _:c14n21 sh:namespace "https://w3id.org/lmodel/iso29100/"^^xsd:anyURI ;
@@ -2019,12 +2020,11 @@ _:c14n6 skos:example "6.6" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
 _:c14n60 skos:example "5.4" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
-_:c14n7 skos:example "6.11" ;
-	linkml:tag "iso29100_clause"^^xsd:anyURI .
-_:c14n8 a linkml:Annotation ;
-	skos:example "5.6" ;
+_:c14n7 skos:example "2026-12-14" ;
+	linkml:tag "iso_open_data_date"^^xsd:anyURI .
+_:c14n8 skos:example "6.11" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
 _:c14n9 a linkml:Annotation ;
-	skos:example "5.4" ;
+	skos:example "5.6" ;
 	linkml:tag "iso29100_clause"^^xsd:anyURI .
 

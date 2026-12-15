@@ -68,7 +68,7 @@ class LinkMLMeta(RootModel):
 
 linkml_meta = LinkMLMeta({'annotations': {'edition': {'tag': 'edition', 'value': '2'},
                      'iso_open_data_date': {'tag': 'iso_open_data_date',
-                                            'value': '2026-11-05'},
+                                            'value': '2026-12-14'},
                      'publication_date': {'tag': 'publication_date',
                                           'value': '2024-02-16'},
                      'replaces': {'tag': 'replaces',

@@ -80,7 +80,7 @@ LICENCE_PAGE = "https://www.iso.org/open-data.html"
 LICENCE_MIRROR = f"https://web.archive.org/web/3000id_/{LICENCE_PAGE}"
 
 # The date the extract was taken from the dataset.
-PINNED_DATE = "2026-11-05"
+PINNED_DATE = "2026-12-14"
 
 # The edition the schema models. The schema header's `version` and `source`
 # carry the same values, and tests/test_upstream.py holds them equal.
@@ -93,7 +93,7 @@ EDITION_ID = 85938
 PINNED_RECORDS = {
     45123: "acb58e6b81aa48be652b487d76a437c25c2e9ce7368fd40a5cfb8361ea2c0d92",
     73722: "56db898fde23fe09a1fe26de44503ca0f641dd36774d1a52e49fd39fdfe357f2",
-    85938: "26a604221ae2b41be123d376a730eec9d296432687a28921b3cc44106e151082",
+    85938: "81f25bb7fff4e92945021f1ed0dc3025377e2760b706daad1acf2c20c86e8f65",
 }
 
 # A record whose reference starts so is a supplement of the edition.
