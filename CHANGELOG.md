@@ -14,7 +14,7 @@ The `v0.0.0` tag is a baseline, not a release: it marks where versioning starts 
 
 - **The ISO Open Data extract is taken from the dataset of 2026-12-14, where the 2024 edition's record has a new French title.**
 - **The sidecar copies and the skills pin are at Knowledge Trust Ladder [v0.73.0](https://github.com/noelmcloughlin/knowledge-trust-ladder/compare/v0.71.0...v0.73.0), which mends the failing daily sync and brings the new website style.**
-- **The sidecar copies and the skills pin are at Knowledge Trust Ladder [v0.78.0](https://github.com/noelmcloughlin/knowledge-trust-ladder/compare/v0.73.0...v0.78.0).**
+- **The sidecar copies and the skills pin are at Knowledge Trust Ladder [v0.79.0](https://github.com/noelmcloughlin/knowledge-trust-ladder/compare/v0.73.0...v0.79.0).**
 
 ## [0.2.4] - 2026-11-30
 
