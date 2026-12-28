@@ -11,10 +11,10 @@ sources:
     resource: docs/about.md
   - id: changelog.md
     resource: CHANGELOG.md
-    title: Unreleased
+    title: "[0.1.0] - 2026-11-05"
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T14:12:24Z"
+  at: "2026-12-28T14:28:36Z"
 status: draft
 ---
 
@@ -25,4 +25,4 @@ The schema was rewritten with the `Pf` prefix on classes and enums and the `pf_`
 The framework gives terms, roles and principles, and leaves the records to whoever applies it. So the fields of `PfRisk`, `PfImpactAssessment`, `PfBreach`, `PfConsent`, `PfPreference` and `PfProcessingActivity` are what an adopter keeps, and `PfRiskLevel` is offered for an organization that adopts it.[^about.md]
 
 [^about.md]: docs/about.md
-[^changelog.md]: CHANGELOG.md, Unreleased
+[^changelog.md]: CHANGELOG.md, [0.1.0] - 2026-11-05

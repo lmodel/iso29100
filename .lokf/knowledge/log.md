@@ -1,5 +1,13 @@
 # Change Log
 
+## 2026-12-28
+
+* **Changed**: the ISO Open Data extract is the one taken on 2026-12-14, not 2026-11-05; NOTICE and the watch's pin moved together.
+* **Changed**: the schema rewrite now cites CHANGELOG.md's [0.1.0] heading, not Unreleased, since the release promoted that section.
+* **Changed**: the workflow now runs daily but goes ahead only on this repository's own weekday, and `keep`, not only `publish`, now holds a write token, committing run records straight to the `knowledge-run-records` branch instead of through a standing pull request.
+* **Changed**: the sync's schedule is daily now, not weekly, so a release reaches this host within a day.
+* **Changed**: a too-long upstream report is now cut below GitHub's limit and posted in full to the run's summary page, and only an issue this workflow itself opened is reused.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.

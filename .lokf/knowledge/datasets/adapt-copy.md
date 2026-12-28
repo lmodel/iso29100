@@ -25,6 +25,9 @@ generated:
   by: process:ktl-librarian
   at: "2026-11-06T21:21:36Z"
 status: draft
+verified:
+  - by: process:ktl-librarian
+    at: "2026-12-28T14:28:36Z"
 ---
 
 # The schema's adapt copy
