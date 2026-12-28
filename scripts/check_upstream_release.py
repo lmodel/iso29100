@@ -38,7 +38,9 @@ the lines that name a pinned record or edition. It reads the dataset's licence
 from ISO's open data page, through the Internet Archive's latest capture when
 iso.org refuses a script, as it usually does. It follows a redirect only over
 https to a host below, sends no token, and prints a Markdown report. It exits 1
-when any of the above is found or a check could not finish.
+when any of the above is found, or when an answer is too large or of another
+shape. It exits 2 when nothing else needs a person but a source did not answer,
+as on a 403, a 503 or a timeout.
 
 Usage::
 
@@ -394,13 +396,28 @@ CHECKS = (
 )
 
 
+def _unanswered(err: BaseException) -> bool:
+    """Whether a source did not answer: it refused, was busy or broke off.
+
+    A file that is gone, a refused redirect and an answer of another shape say
+    something about the source, so they need a person at once.
+    """
+    if isinstance(err, urllib.error.HTTPError):
+        return err.code in (403, 408, 429) or err.code >= 500
+    if isinstance(err, urllib.error.URLError):
+        return isinstance(err.reason, OSError)
+    return isinstance(
+        err, (ConnectionError, TimeoutError, EOFError, http.client.HTTPException)
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
         "--report", type=Path, help="Also write the Markdown report to this file"
     )
     args = parser.parse_args(argv)
-    lines, attention = [], False
+    lines, attention, unanswered = [], False, False
     for label, check in CHECKS:
         try:
             found, needs = check()
@@ -409,14 +426,17 @@ def main(argv: list[str] | None = None) -> int:
         # page cut short, and ValueError a line that is not JSON or UTF-8.
         except (OSError, http.client.HTTPException, EOFError, ValueError) as err:
             found = [f"- **The {label} check could not finish: {_code(err)}.**"]
-            needs = True
+            needs = not _unanswered(err)
+            unanswered = unanswered or not needs
         lines += found
         attention = attention or needs
     text = "\n".join(lines) + "\n"
     print(text, end="")
     if args.report:
         args.report.write_text(text, encoding="utf-8")
-    return 1 if attention else 0
+    if attention:
+        return 1
+    return 2 if unanswered else 0
 
 
 if __name__ == "__main__":
