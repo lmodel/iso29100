@@ -102,7 +102,7 @@ generated:
 status: draft
 verified:
   - by: process:ktl-librarian
-    at: "2026-11-05T14:23:23Z"
+    at: "2026-12-28T14:28:36Z"
 ---
 
 # Knowledge sources map

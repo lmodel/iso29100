@@ -13,14 +13,14 @@ sources:
     title: the header comment
 generated:
   by: process:ktl-librarian
-  at: "2026-11-05T14:12:24Z"
+  at: "2026-12-28T14:28:36Z"
 status: draft
 ---
 
 # Knowledge librarian (knowledge-librarian.yaml)
 
-The workflow runs on Mondays or by hand. It never pushes to the default branch and never merges. It stays inert until `KNOWLEDGE_LIBRARIAN_ENABLED` is `true`.[^knowledge-librarian.yaml]
+The workflow's cron fires every day, but a scheduled run goes ahead only on this repository's own weekday: `KNOWLEDGE_LIBRARIAN_DAY` when the repository sets it, else the weekday its numeric ID picks. Repositories that share one agent account so get their runs on different days. A run never pushes to the default branch and never merges on its own, and the workflow stays inert until `KNOWLEDGE_LIBRARIAN_ENABLED` is `true`.[^knowledge-librarian.yaml]
 
-Its `refresh` job runs the agent with a read-only token and no git credentials, and only its `publish` job, which runs no agent code, can push a branch and open the pull request.[^knowledge-librarian.yaml]
+Its `refresh` job runs the agent with a read-only token and no git credentials, and hands on the patch file the agent wrote. Only `publish` and `keep`, which run no agent code, hold a token that can write: `publish` pushes the branch and opens the pull request, and `keep` commits the run record to the branch `knowledge-run-records`, under `.lokf/runs/`, with no pull request.[^knowledge-librarian.yaml]
 
 [^knowledge-librarian.yaml]: .github/workflows/knowledge-librarian.yaml, the header comment
